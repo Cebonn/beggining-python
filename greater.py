@@ -1,0 +1,6 @@
+name=input("What is your name?")
+# name=("Bonn")
+print("hello!",name)
+age=input("How old are u?")
+print(age,"Glad to hear that")
+print(f"{name} you are {age} years old")
